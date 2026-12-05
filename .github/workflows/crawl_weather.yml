@@ -1,0 +1,40 @@
+name: Crawl Hanoi Weather Reference
+
+on:
+  schedule:
+    # Chay 2 lan/ngay vao 01:45 UTC (08:45 VN) va 15:45 UTC (22:45 VN)
+    # Leich gio so voi action crawl_aq (08:20 va 20:20 VN) de tranh xung dot commit
+    - cron: "45 1,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-weather:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests pandas
+
+      - name: Run weather crawler
+        run: python scripts/crawl_hanoi_weather.py
+
+      - name: Commit and push weather data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update weather data $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main
+            git push
+          fi
