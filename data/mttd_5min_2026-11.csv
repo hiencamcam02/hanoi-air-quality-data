@@ -9306,6 +9306,10 @@ station_id,station_name,parameter,measured_at,hour_end,value_ugm3,is_hold_window
 15,Minh Khai - Bac Tu Liem,O3,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,0.62,0
 15,Minh Khai - Bac Tu Liem,PM2.5,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,26.87,0
 15,Minh Khai - Bac Tu Liem,SO2,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,1.65,0
+48,Cong vien Nhan Chinh - Khuat Duy Tien,NO2,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,50.96,0
+48,Cong vien Nhan Chinh - Khuat Duy Tien,O3,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,27.65,0
+48,Cong vien Nhan Chinh - Khuat Duy Tien,PM10,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,7.63,0
+48,Cong vien Nhan Chinh - Khuat Duy Tien,PM2.5,2026-11-11T00:00:00+07:00,2026-11-11T00:00:00+07:00,3.94,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,NO2,2026-11-11T00:05:00+07:00,2026-11-11T01:00:00+07:00,72.0,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,O3,2026-11-11T00:05:00+07:00,2026-11-11T01:00:00+07:00,18.08,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,PM10,2026-11-11T00:05:00+07:00,2026-11-11T01:00:00+07:00,34.95,0
