@@ -23817,6 +23817,7 @@ station_id,station_name,parameter,measured_at,hour_end,value_ugm3,is_hold_window
 48,Cong vien Nhan Chinh - Khuat Duy Tien,O3,2026-11-20T00:00:00+07:00,2026-11-20T00:00:00+07:00,27.69,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,PM10,2026-11-20T00:00:00+07:00,2026-11-20T00:00:00+07:00,17.68,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,PM2.5,2026-11-20T00:00:00+07:00,2026-11-20T00:00:00+07:00,15.06,0
+48,Cong vien Nhan Chinh - Khuat Duy Tien,SO2,2026-11-20T00:00:00+07:00,2026-11-20T00:00:00+07:00,2.87,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,NO2,2026-11-20T00:05:00+07:00,2026-11-20T01:00:00+07:00,17.17,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,O3,2026-11-20T00:05:00+07:00,2026-11-20T01:00:00+07:00,27.51,0
 48,Cong vien Nhan Chinh - Khuat Duy Tien,PM10,2026-11-20T00:05:00+07:00,2026-11-20T01:00:00+07:00,12.58,0
